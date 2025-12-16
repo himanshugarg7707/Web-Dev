@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Netflix — TV Shows</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">NETFLIX</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="tvshows.html" class="active">TV Shows</a>
+        <a href="movies.html">Movies</a>
+      </nav>
+      <div class="actions">
+        <input class="search" placeholder="Search" aria-label="Search">
+        <div class="profile">HG</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero" style="background-image: url('https://image.tmdb.org/t/p/original/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="title">Top TV Shows</h1>
+        <p class="subtitle">Catch the most talked-about series right now.</p>
+        <div class="hero-actions">
+          <button class="btn btn-play">▶ Play</button>
+          <button class="btn btn-info">+ My List</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TV show rows -->
+    <section class="rows container">
+      <h2 class="row-title">Popular TV Shows</h2>
+      <div class="row-wrapper">
+        <div class="row" id="popular-tv-row">
+          <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w300/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg" alt="Stranger Things">
+            <div class="movie-hover">Stranger Things</div>
+          </div>
+          <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w300/ggFHVNu6YYI5L9pCfOacjizRGt.jpg" alt="Breaking Bad">
+            <div class="movie-hover">Breaking Bad</div>
+          </div>
+          <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w300/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg" alt="Money Heist">
+            <div class="movie-hover">Money Heist</div>
+          </div>
+          <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w300/1Wlwnhn5sXUIwlxpJgWszT622PS.jpg" alt="The Witcher">
+            <div class="movie-hover">The Witcher</div>
+          </div>
+        </div>
+        <div class="row-controls">
+          <button class="scroll-btn" data-target="popular-tv-row" data-direction="left">◀</button>
+          <button class="scroll-btn" data-target="popular-tv-row" data-direction="right">▶</button>
+        </div>
+      </div>
+
+      <h2 class="row-title">Recently Added</h2>
+      <div class="row-wrapper">
+        <div class="row" id="recent-tv-row">
+          <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w300/roYCJl1pvsRvaRx1vJ5dHYnJsNP.jpg" alt="The Crown">
+            <div class="movie-hover">The Crown</div>
+          </div>
+          <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w300/ggFHVNu6YYI5L9pCfOacjizRGt.jpg" alt="Friends">
+            <div class="movie-hover">Friends</div>
+          </div>
+          <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w300/dC0cG5H4sYlxk27Q0g7rwhlgh5g.jpg" alt="Peaky Blinders">
+            <div class="movie-hover">Peaky Blinders</div>
+          </div>
+          <div class="movie-card">
+            <img src="https://image.tmdb.org/t/p/w300/o5B8H7kKZfxe7F6lhqzHbGrUx1X.jpg" alt="Narcos">
+            <div class="movie-hover">Narcos</div>
+          </div>
+        </div>
+        <div class="row-controls">
+          <button class="scroll-btn" data-target="recent-tv-row" data-direction="left">◀</button>
+          <button class="scroll-btn" data-target="recent-tv-row" data-direction="right">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>© Dummy — Not affiliated with Netflix</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!-- movies.html with hero thumbnail included -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Netflix — Movies</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">NETFLIX</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="tvshows.html">TV Shows</a>
+        <a href="movies.html" class="active">Movies</a>
+      </nav>
+      <div class="actions">
+        <input class="search" placeholder="Search" aria-label="Search">
+        <div class="profile">HG</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('https://image.tmdb.org/t/p/original/s3TBrRGB1iav7gFOCNx3H31MoES.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="title">Blockbuster Movies</h1>
+        <p class="subtitle">Browse the hottest movies available.</p>
+      </div>
+    </section>
+
+    <section class="rows container">
+      <h2 class="row-title">Top Rated Movies</h2>
+      <div class="row-wrapper">
+        <div class="row" id="top-movies-row">
+          <div class="movie-card"><img src="https://image.tmdb.org/t/p/w200/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg" alt="Inception" onerror="this.src='https://via.placeholder.com/200x300?text=Poster+N/A'"><div class="movie-hover">Inception</div></div>
+          <div class="movie-card"><img src="https://image.tmdb.org/t/p/w200/nBNZadXqJSdt05SHLqgT0HuC5Gm.jpg" alt="Interstellar" onerror="this.src='https://via.placeholder.com/200x300?text=Poster+N/A'"><div class="movie-hover">Interstellar</div></div>
+          <div class="movie-card"><img src="https://image.tmdb.org/t/p/w200/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="The Dark Knight" onerror="this.src='https://via.placeholder.com/200x300?text=Poster+N/A'"><div class="movie-hover">The Dark Knight</div></div>
+          <div class="movie-card"><img src="https://image.tmdb.org/t/p/w200/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Joker" onerror="this.src='https://via.placeholder.com/200x300?text=Poster+N/A'"><div class="movie-hover">Joker</div></div>
+        </div>
+      </div>
+
+      <h2 class="row-title">Recently Added</h2>
+      <div class="row-wrapper">
+        <div class="row" id="recent-movies-row">
+          <div class="movie-card"><img src="https://image.tmdb.org/t/p/w200/ulzhLuWrPK07P1YkdWQLZnQh1JL.jpg" alt="Avengers: Endgame" onerror="this.src='https://via.placeholder.com/200x300?text=Poster+N/A'"><div class="movie-hover">Avengers: Endgame</div></div>
+          <div class="movie-card"><img src="https://image.tmdb.org/t/p/w200/6ELJEzQJ3Y45HczvreC3dg0GV5R.jpg" alt="Black Panther" onerror="this.src='https://via.placeholder.com/200x300?text=Poster+N/A'"><div class="movie-hover">Black Panther</div></div>
+          <div class="movie-card"><img src="https://image.tmdb.org/t/p/w200/q719jXXEzOoYaps6babgKnONONX.jpg" alt="Spirited Away" onerror="this.src='https://via.placeholder.com/200x300?text=Poster+N/A'"><div class="movie-hover">Spirited Away</div></div>
+          <div class="movie-card"><img src="https://image.tmdb.org/t/p/w200/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg" alt="Parasite" onerror="this.src='https://via.placeholder.com/200x300?text=Poster+N/A'"><div class="movie-hover">Parasite</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© Dummy — Not affiliated with Netflix</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

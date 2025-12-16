@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="intro.css">
+</head>
+<body>
+  <div class="intro-container">
+    <div class="netflix-n">N</div>
+    <audio id="introSound" src="taa-da.mp3"></audio>
+  </div>
+
+<script>
+const logo = document.querySelector('.netflix-n');
+const sound = document.getElementById('introSound');
+
+logo.addEventListener('mouseenter', () => {
+  sound.play().catch(e => console.log('Audio autoplay blocked'));
+  logo.style.animation = 'netflixIntro 3s forwards';
+  
+  // Redirect after animation completes
+  setTimeout(() => {
+    window.location.href = 'login.html';
+  }, 3200);
+}, { once: true });
+</script>
+</body>
+</html>

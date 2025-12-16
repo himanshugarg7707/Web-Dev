@@ -1,0 +1,118 @@
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background: #141414; /* Netflix black */
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+select {   width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  background: #333;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 16px;
+}
+/* Login container */
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  animation: fadeIn 1s ease forwards;
+}
+
+/* Login box */
+.login-box {
+  background: rgba(0,0,0,0.85);
+  padding: 40px 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+  animation: slideUp 0.8s ease forwards;
+}
+
+/* Logo */
+.logo {
+  font-size: 36px;
+  font-weight: 700;
+  color: #E50914;
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+/* Form inputs */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  background: #333;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 16px;
+}
+
+form input:focus {
+  outline: none;
+  background: #444;
+}
+
+/* Login button */
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  background: #E50914;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.btn-login:hover {
+  background: #f6121d;
+}
+
+/* Signup link */
+.signup-link {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #b3b3b3;
+}
+
+.signup-link a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+
+}
+
+/* Animations */
+@keyframes slideUp {
+  0% { transform: translateY(50px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
